@@ -327,6 +327,14 @@ export const portfolioData = {
       techStack: ["React", "TypeScript", "Vite", "Dexie", "Firebase", "PWA"],
       link: "https://hazari-card-game-scoring.vercel.app/",
     },
+    {
+      id: 20,
+      title: "AI Coding Harness Kit - Persistent Memory for AI Coding Agents",
+      description:
+        "Open-source toolkit that gives Claude Code, Codex, Cursor, Windsurf, Antigravity, Copilot, Gemini CLI and OpenCode memory between sessions: AGENTS.md, SESSION.md, CHECKLIST.md and HANDOFF.md, five reusable skills, a CLI and a zero-dependency MCP server.",
+      techStack: ["Node.js", "MCP", "Agent Skills", "AGENTS.md", "CLI", "Claude Code", "Codex", "Cursor"],
+      link: "https://github.com/Mehedi-Hasan-Abir/ai-coding-harness-kit",
+    },
   ],
   skills: [
     {
@@ -522,12 +530,12 @@ export const portfolioData = {
       thumbnail: "/images/blog-coding-harness.webp",
       thumbnailWidth: 1200,
       thumbnailHeight: 670,
-      // Full text is published on this site. The Medium cross-post is being
-      // prepared; externalLink is added here once it is published.
+      // Full text is published on this site (also on Towards AI). The open-source
+      // kit has its own case study at /projects/ai-coding-harness-kit/.
       internalPath: "/blog/ai-coding-harness/",
       platform: "Medium",
       date: "2026-10-03",
-      tags: ["AI", "Programming", "Claude", "Software Development", "Productivity"]
+      tags: ["AI", "Programming", "Claude", "Software Development", "Productivity", "Open Source"]
     },
     {
       id: 7,

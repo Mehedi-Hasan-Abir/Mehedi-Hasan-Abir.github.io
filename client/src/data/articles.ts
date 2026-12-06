@@ -47,10 +47,13 @@ const coreArticles: Article[] = [
     summary:
       "Stop re-explaining your project every session. AGENTS.md, SESSION.md, CHECKLIST.md and HANDOFF.md give Claude Code or OpenCode memory. Prompt included.",
     date: "2026-10-03",
-    tags: ["AI", "Programming", "Claude", "Software Development", "Productivity"],
-    // Cross-post to Medium is in preparation; externalLink is added then.
+    updated: "2026-12-06",
+    tags: ["AI", "Programming", "Claude", "Software Development", "Productivity", "Open Source"],
+    externalLink: "https://pub.towardsai.net/the-ai-coding-harness-i-reuse-on-every-project-4-files-skills-936cdd492c3e",
+    externalPlatform: "Towards AI",
     blogId: 6,
     blocks: [
+      { t: "note", text: "Update, December 2026: this harness is now open source as the AI Coding Harness Kit. Install it in any repo with npx ai-coding-harness-kit init. It works with Claude Code, Codex, Cursor, Windsurf, Antigravity, GitHub Copilot, Gemini CLI and OpenCode, and includes an MCP server. Source: github.com/Mehedi-Hasan-Abir/ai-coding-harness-kit" },
       { t: "p", text: "You spend an hour with an AI coding agent. It fixes the bug, refactors the module, and finds the real cause of the failing test." },
       { t: "p", text: "The next morning you open a new session and it knows none of it. It repeats the same dead end. It undoes a decision you made yesterday. You explain the project again from scratch." },
       { t: "p", text: "The model isn't the problem. The agent has nowhere to keep its work." },
@@ -145,6 +148,10 @@ const coreArticles: Article[] = [
       { t: "h2", text: "Start tomorrow's session where today's ended" },
       { t: "p", text: "For your first project, start with a clear deliverable and a useful SESSION.md. Add the skill that helps with your next task." },
       { t: "p", text: "When you come back tomorrow, or hand the work to another agent, you should be able to see what happened and continue from there. That is the whole point of the four files." },
+      { t: "h2", text: "Get the AI Coding Harness Kit" },
+      { t: "p", text: "I packaged this setup as an open-source toolkit, the [AI Coding Harness Kit](https://github.com/Mehedi-Hasan-Abir/ai-coding-harness-kit). One command adds the four files, a CLAUDE.md that imports AGENTS.md, and five skills (setup, log, verify, handoff, resume) without overwriting anything already in your repo:" },
+      { t: "code", text: "npx ai-coding-harness-kit init" },
+      { t: "p", text: "Cursor, Windsurf, Google Antigravity, GitHub Copilot, Codex and OpenCode read AGENTS.md natively, and the kit puts the skills where each tool looks. Its MCP server (`npx -y ai-coding-harness-kit mcp`) gives any MCP client tools to read the session state, log changes, set the next action and write the handoff. Gemini CLI users can install it as an extension, and Claude Code users as a plugin. Setup for each tool is in the repository's [integration guide](https://github.com/Mehedi-Hasan-Abir/ai-coding-harness-kit/blob/main/docs/INTEGRATIONS.md)." },
     ],
   },
   {

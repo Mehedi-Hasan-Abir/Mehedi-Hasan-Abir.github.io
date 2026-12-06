@@ -490,11 +490,22 @@ async function createStaticRouteFallbacks() {
         { "@type": "ListItem", "position": 3, "name": study.title, "item": url },
       ],
     };
-    routes.push({
-      file: `projects/${study.slug}/index.html`,
-      page: `project:${study.slug}`,
-      html: addSchema(withMeta(`${study.title} | Mehedi Hasan Abir`, study.summary, url, study.slug), breadcrumb),
-    });
+    let html = addSchema(withMeta(`${study.title} | Mehedi Hasan Abir`, study.summary, url, study.slug), breadcrumb);
+    if (study.software) {
+      html = addSchema(html, {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        name: study.title.split(":")[0],
+        description: study.summary,
+        url,
+        codeRepository: study.software.repository,
+        programmingLanguage: study.software.languages,
+        license: study.software.license,
+        keywords: study.software.keywords.join(", "),
+        author: { "@id": `${SITE}/#person` },
+      });
+    }
+    routes.push({ file: `projects/${study.slug}/index.html`, page: `project:${study.slug}`, html });
   }
 
   for (const article of articles) {
