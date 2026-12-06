@@ -8,6 +8,10 @@
 - [Selected work](https://mhabir.dev/works/): AI/ML projects and case studies
 - [Research](https://mhabir.dev/research/): IEEE paper on Bengali intent classification (BNIntent30, GAN-BnBERT) and ECG classification work
 
+## Open source
+
+- [AI Coding Harness Kit](https://github.com/Mehedi-Hasan-Abir/ai-coding-harness-kit): build once, remember everything, ship consistently. Persistent memory for AI coding agents (Claude Code, Codex, Cursor, Windsurf, Google Antigravity, GitHub Copilot, Gemini CLI, OpenCode): AGENTS.md, SESSION.md, CHECKLIST.md and HANDOFF.md, five skills, a CLI (`npx ai-coding-harness-kit init`) and an MCP server (`npx -y ai-coding-harness-kit mcp`). Case study: https://mhabir.dev/projects/ai-coding-harness-kit/
+
 ## Writing
 
 - [15 Best GitHub Repos for Claude Code, Codex and OpenCode](https://mhabir.dev/blog/best-github-repos-claude-code-codex-opencode/): agent skills and tools for AI coding agents, grouped by job, with install commands
